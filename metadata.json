@@ -1,0 +1,6 @@
+{
+  "name": "Wasaib Mela Restaurant",
+  "description": "Authentic Pakistani & Multani Cuisine - Luxury Dining Experience with traditional recipes, live reservations, full menu, deals, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
