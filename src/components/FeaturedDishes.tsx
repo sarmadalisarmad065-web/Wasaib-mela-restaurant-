@@ -21,10 +21,11 @@ export const FeaturedDishes: React.FC<FeaturedDishesProps> = ({
   const categories: FoodCategory[] = [
     'All',
     'Karahi & Handi',
-    'Rice & Biryani',
     'BBQ & Sajji',
-    'Traditional Stews',
-    'Naan & Breads',
+    'Pizza & Pasta',
+    'Burgers, Rolls & Fries',
+    'Rice & Biryani',
+    'Bar & Beverages',
     'Drinks & Desserts',
   ];
 

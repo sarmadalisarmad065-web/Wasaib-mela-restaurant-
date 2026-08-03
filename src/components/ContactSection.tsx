@@ -61,7 +61,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ darkMode }) => {
               {CONTACT_DATA.address}, {CONTACT_DATA.city}
             </p>
             <a
-              href="https://www.google.com/maps/search/?api=1&query=19+Kassi+Vehari+Road+Multan"
+              href={CONTACT_DATA.googleMapShareUrl || "https://maps.app.goo.gl/TGrD0a2BYtGAYOqGv"}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#D97706] hover:underline"
